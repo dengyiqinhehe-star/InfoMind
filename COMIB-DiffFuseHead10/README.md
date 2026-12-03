@@ -1,4 +1,4 @@
-# COMIB-DiffFuseHead10
+# InfoMind
 
 ## Usage
 
