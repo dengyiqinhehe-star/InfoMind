@@ -1,4 +1,4 @@
-# InfoMind
+# InfoMind: Beyond Text-Dominated Fusion: Task-Oriented Multimodal Representation Learning
 
 ## Usage
 
