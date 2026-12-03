@@ -27,9 +27,9 @@ shapes, and raw text before writing `datasets/manifest.json`.
 
 python -m src.train
 
-## COMIB-DiffFuseHead10
+## InfoMind
 
-COMIB keeps the DiffuFuse backbone, diffusion objectives, and original task
+InfoMind keeps the DiffuFuse backbone, diffusion objectives, and original task
 fusion head. The IB branch does not replace the original 1024-dimensional task
 features: it produces sample-conditioned modality gates that control them.
 During training, COMIB reads reparameterized shared VIB samples; during
